@@ -1,0 +1,6 @@
+{
+  "name": "Regularization Lab — Model Validation Suite",
+  "description": "Interactive neural network validation suite for comparing baseline, dropout, L2 weight decay, and early stopping regularization experiments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
